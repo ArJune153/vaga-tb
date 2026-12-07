@@ -16,12 +16,6 @@
     </a>
 </div>
 
-    <div class="video-section"> 
-    <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 12px;"> 
-      <source :src="require('@/assets/New_York_360p_compressed.mp4')" type="video/mp4" /> 
-    </video> 
-  </div>
-
     <div class="online-all">
   <div class="user-online-status">
     <i class="fas fa-circle online-icon"></i>
